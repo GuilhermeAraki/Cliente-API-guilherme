@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>br.com.arquitetura</groupId>
-	<artifactId>cliente-api</artifactId>
+	<artifactId>cliente_api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>cliente-api</name>
+	<name>cliente_api</name>
 	<description>API para cadastro de clientes</description>
 	<url/>
 	<licenses>
